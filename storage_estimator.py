@@ -15,6 +15,7 @@ storage_needed_copies_gb = storage_needed_copies / 1024
 transfer_seconds = total_megabits / upload_speed_mbps
 transfer_minutes = transfer_seconds / 60
 
+print("-----STORAGE ESTIMATOR-----")
 print("Student:", student_name)
 print("Total storage (MB):", total_mb)
 print("Approx. total storage (GB):", total_gb)
