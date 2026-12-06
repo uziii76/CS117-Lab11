@@ -14,6 +14,7 @@ storage_needed_copies_gb = storage_needed_copies / 1024
 # Calculate the ideal file transfer time in seconds and minutes
 transfer_seconds = total_megabits / upload_speed_mbps
 transfer_minutes = transfer_seconds / 60
+transfer_hours = transfer_minutes / 60
 
 print("-----STORAGE ESTIMATOR-----")
 print("Student:", student_name)
@@ -23,3 +24,4 @@ print("Storage for backup copies (MB):", storage_needed_copies)
 print("Storage for backup copies (GB):", storage_needed_copies_gb)
 print("Ideal transfer time (seconds):", transfer_seconds)
 print("Ideal transfer time (minutes):", transfer_minutes)
+print("Ideal transfer time (hours):", transfer_hours)
